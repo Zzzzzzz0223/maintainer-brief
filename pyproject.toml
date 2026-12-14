@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "maintbrief"
-version = "0.1.0"
-description = "A small, dependency-free maintainer report for GitHub repositories."
+version = "0.2.0"
+description = "A small, dependency-free maintainer toolbox for GitHub repositories."
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
@@ -19,6 +19,8 @@ classifiers = [
 
 [project.scripts]
 maintbrief = "maintbrief.cli:main"
+repo-guard = "maintbrief.repo_guard:main"
+release-notes = "maintbrief.release_notes:main"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

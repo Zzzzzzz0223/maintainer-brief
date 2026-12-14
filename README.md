@@ -49,6 +49,34 @@ Example output:
 - Label or close the 8 unlabeled issues.
 ```
 
+## Toolbox
+
+The same install also provides two smaller maintainer tools:
+
+### repo-guard
+
+Audit a repository before a release or an open-source application:
+
+```bash
+repo-guard .
+repo-guard . --json
+```
+
+It checks for README, LICENSE, CONTRIBUTING, SECURITY, the main README
+sections, tests, and CI configuration, then exits non-zero when required files
+are missing.
+
+### release-notes
+
+Turn conventional commits into Markdown release notes:
+
+```bash
+release-notes --from v0.1.0 --version v0.2.0
+```
+
+`feat:`, `fix:`, `perf:`, and related prefixes are grouped into Added,
+Fixed, Performance, and other sections.
+
 ## Development
 
 ```bash
